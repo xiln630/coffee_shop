@@ -17,10 +17,10 @@ class _ShopPageState extends State<ShopPage> {
     Provider.of<CoffeeShop>(context, listen: false).addItemToCart(coffee);
 
     // alert user
-    showDialog(
-      context: context,
-      builder: (context) => const AlertDialog(
-        title: Text('Successfully added to cart'),
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text("Successfully added ${coffee.name} to cart"),
+        duration: const Duration(seconds: 2),
       ),
     );
   }

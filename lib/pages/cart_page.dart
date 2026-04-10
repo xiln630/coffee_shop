@@ -15,13 +15,19 @@ class _CartPageState extends State<CartPage> {
   // remove coffee from cart
   void removeFromCart(Coffee coffee) {
     Provider.of<CoffeeShop>(context, listen: false).removeItemFromCart(coffee);
+
+    // show snackbar
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text("Removed ${coffee.name} from cart"),
+        duration: const Duration(seconds: 2),
+      ),
+    );
   }
 
   // pay now button
   void payNow() {
-    /* 
-      fill out your payment service here
-    */
+    
   }
 
   @override

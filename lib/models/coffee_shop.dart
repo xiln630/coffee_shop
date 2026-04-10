@@ -8,30 +8,30 @@ class CoffeeShop extends ChangeNotifier {
     Coffee(
       name: 'Long Black',
       price: '4.10',
-      imagePath: 'lib/images/black.png',
+      imagePath: 'assets/images/black.png',
     ),
     // espresso
     Coffee(
       name: 'Espresso',
       price: '3.50',
-      imagePath: 'lib/images/expresso.png',
+      imagePath: 'assets/images/expresso.png',
     ),
     // iced coffee
     Coffee(
       name: 'Iced Coffee',
       price: '4.40',
-      imagePath: 'lib/images/iced-coffee.png',
+      imagePath: 'assets/images/iced-coffee.png',
     ),
     // latte
     Coffee(
       name: 'Latte',
       price: '4.20',
-      imagePath: 'lib/images/latte.png',
+      imagePath: 'assets/images/latte.png',
     ),
   ];
 
   // user cart
-  List<Coffee> _userCart = [];
+  final List<Coffee> _userCart = [];
 
   // get coffee list
   List<Coffee> get coffeeShop => _shop;
